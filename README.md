@@ -1,3 +1,6 @@
+# Hi, I'm Mohammed Izzaldin 👋
+### Flutter & .NET Backend Developer
+
 <h2>🛠️ Tech Stack</h2>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=flutter,dart,cs,dotnet,firebase,postgres,sqlite&perline=7" alt="stack" />
