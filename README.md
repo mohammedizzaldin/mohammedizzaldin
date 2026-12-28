@@ -17,12 +17,29 @@
   <img src="https://img.shields.io/badge/EF_Core-6C3483?style=for-the-badge&logo=nuget&logoColor=white" alt="EF Core" />
   <img src="https://img.shields.io/badge/Dapper-C0392B?style=for-the-badge&logo=nuget&logoColor=white" alt="Dapper" />
 </p>
-## 🧠 Backend Practices
+<h1 align="center">🧠 Backend Practices</h1>
 
-![SOLID](https://img.shields.io/badge/SOLID-Principles-blue?style=for-the-badge)
-![REST API](https://img.shields.io/badge/REST-API-green?style=for-the-badge)
-![JWT](https://img.shields.io/badge/JWT-Authentication-orange?style=for-the-badge)
-![API Security](https://img.shields.io/badge/API-Security-red?style=for-the-badge)
+<h3 align="center">Architecture & Design</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SOLID-Principles-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/REST-API-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Policy--Based-Authorization-purple?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Ownership-Checks-darkblue?style=for-the-badge" />
+</p>
+
+<h3 align="center">Authentication & Security</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/API-Security-red?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OAuth-2.0-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/JWT-Authentication-black?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Access-Token-yellow?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Refresh-Token-gold?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OTP-Verification-teal?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Rate-Limiting-crimson?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Authorization-darkred?style=for-the-badge" />
+</p>
 
 <h2>📫 Contact</h2>
 <p align="center">
